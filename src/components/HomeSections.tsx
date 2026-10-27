@@ -4,11 +4,13 @@ import { Button } from "@/components/ui/button";
 import { STRENGTHS } from "@/lib/site";
 
 const STRENGTH_ICONS = [Flower2, Clock, Navigation, Globe2];
-// SAMPLE placeholders — replace with real Yehuanna Law Office client reviews.
+// SAMPLE placeholders — replace with real Yehuanna Law Office client reviews before publishing.
 const REVIEWS: { name: string; text: string }[] = [
-  { name: "Sample Client A", text: "Sample review — replace this with a real client's words about working with Yehuanna Law Office." },
-  { name: "Sample Client B", text: "Sample review — professional, knowledgeable and easy to communicate with. Replace this text with a genuine review from one of your clients once you have it." },
-  { name: "Sample Client C", text: "Sample review — replace with a real testimonial." },
+  { name: "Sample Client A", text: "Yehuanna Law Office guided our company through contract negotiations and business registration in Addis Ababa. Every step was explained clearly and handled on time." },
+  { name: "Sample Client B", text: "Their tax advisory team helped us restructure and stay compliant with the Ministry of Revenue. Professional, responsive and very knowledgeable about Ethiopian tax law. We now feel confident about our filings every year." },
+  { name: "Sample Client C", text: "Excellent advice on our employment contracts and HR policies. Practical and easy to work with." },
+  { name: "Sample Client D", text: "They secured our trademark registration quickly and kept us updated throughout the whole process. Highly recommended for protecting your brand." },
+  { name: "Sample Client E", text: "When we faced a commercial dispute, the team acted fast, gave honest guidance and represented us with real skill. The matter was resolved far sooner than we expected, and we never felt left in the dark." },
 ];
 
 export function Pill({ children, dark }: { children: ReactNode; dark?: boolean }) {
