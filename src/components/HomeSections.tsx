@@ -77,27 +77,32 @@ export function Testimonials() {
           <h2 className="reveal mt-5 font-display text-4xl font-bold text-primary">Customer Testimonials</h2>
           <div className="mt-8 grid items-center gap-6 md:grid-cols-[260px_1fr]">
             <div>
-              <p className="text-2xl font-bold text-foreground">EXCELLENT</p>
-              <div aria-label="5 out of 5 stars" className="mt-1 flex justify-center gap-1 text-accent">{Array.from({ length: 5 }).map((_, i) => <Star key={i} aria-hidden="true" className="h-7 w-7 fill-current" />)}</div>
-              <p className="mt-1 text-sm text-muted-foreground">Sample reviews shown</p>
+              <p className="text-3xl font-bold uppercase text-foreground">Excellent</p>
+              <div aria-label="5 out of 5 stars" className="mt-2 flex justify-center gap-0.5 text-google-yellow">{Array.from({ length: 5 }).map((_, i) => <Star key={i} aria-hidden="true" className="h-9 w-9 fill-current" />)}</div>
+              <p className="mt-2 text-lg text-foreground">Sample reviews shown</p>
+              <p aria-label="Google" className="mt-1 text-5xl font-medium tracking-tight">
+                <span className="text-google-blue">G</span><span className="text-google-red">o</span><span className="text-google-yellow">o</span><span className="text-google-blue">g</span><span className="text-google-green">l</span><span className="text-google-red">e</span>
+              </p>
             </div>
             <div className="min-w-0">
-            <div ref={track} id="google-reviews" onScroll={updatePosition} tabIndex={0} aria-label="Google customer reviews" role="region" className="flex snap-x snap-mandatory items-start gap-4 overflow-x-auto pb-2 focus-visible:outline-2 focus-visible:outline-ring">
+            <div ref={track} id="google-reviews" onScroll={updatePosition} tabIndex={0} aria-label="Google customer reviews" role="region" className="flex snap-x snap-mandatory items-stretch gap-4 overflow-x-auto pb-4 focus-visible:outline-2 focus-visible:outline-ring [scrollbar-width:thin]">
               {REVIEWS.map((r, i) => (
-                <div key={r.name} className="min-h-[250px] w-[min(340px,75vw)] shrink-0 snap-start rounded-lg bg-muted p-5 text-left">
-                  <div className="flex items-center gap-3">
-                    <span aria-hidden="true" className={`grid h-10 w-10 shrink-0 place-items-center rounded-full text-lg text-primary-foreground ${["bg-primary", "bg-google-green", "bg-google-blue", "bg-google-red"][i % 4]}`}>{r.name.charAt(0).toUpperCase()}</span>
+                <div key={r.name} className="min-h-[240px] w-[min(380px,88vw)] shrink-0 snap-start rounded-2xl bg-muted p-5 text-left">
+                  <div className="flex items-start gap-3">
+                    <span aria-hidden="true" className="grid h-11 w-11 shrink-0 place-items-center rounded-full bg-muted-foreground/70 text-xl text-primary-foreground">{r.name.charAt(0).toUpperCase()}</span>
                     <div className="min-w-0 flex-1">
-                      <p className="font-semibold">{r.name}</p>
+                      <p className="font-semibold text-foreground">{r.name}</p>
+                      <p className="text-sm text-muted-foreground">Sample review</p>
                     </div>
+                    <GoogleMark />
                   </div>
-                  <div aria-label="5 out of 5 stars" className="mt-3 flex items-center gap-0.5 text-accent">{Array.from({ length: 5 }).map((_, i) => <Star key={i} aria-hidden="true" className="h-4 w-4 fill-current" />)}</div>
-                  <p id={`review-${i}`} className={`mt-3 leading-relaxed ${expanded.includes(r.name) ? "" : "line-clamp-4"}`}>{r.text}</p>
+                  <div aria-label="5 out of 5 stars" className="mt-3 flex items-center gap-0.5 text-google-yellow">{Array.from({ length: 5 }).map((_, i) => <Star key={i} aria-hidden="true" className="h-5 w-5 fill-current" />)}</div>
+                  <p id={`review-${i}`} className={`mt-3 text-lg leading-relaxed text-foreground ${expanded.includes(r.name) ? "" : "line-clamp-4"}`}>{r.text}</p>
                   {r.text.length > 160 && <Button variant="link" className="mt-1 h-auto px-0 py-1 text-muted-foreground" aria-expanded={expanded.includes(r.name)} aria-controls={`review-${i}`} onClick={() => setExpanded((names) => names.includes(r.name) ? names.filter((name) => name !== r.name) : [...names, r.name])}>{expanded.includes(r.name) ? "Read less" : "Read more"}</Button>}
                 </div>
               ))}
             </div>
-            <div className="mt-3 flex justify-end gap-2">
+            <div className="mt-3 flex justify-center gap-2 md:justify-end">
               <Button variant="outline" size="icon" className="rounded-full" aria-label="Previous reviews" title="Previous reviews" aria-controls="google-reviews" disabled={position.start} onClick={() => move(-1)}><ChevronLeft /></Button>
               <Button variant="outline" size="icon" className="rounded-full" aria-label="Next reviews" title="Next reviews" aria-controls="google-reviews" disabled={position.end} onClick={() => move(1)}><ChevronRight /></Button>
             </div>
