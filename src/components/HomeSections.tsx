@@ -93,7 +93,7 @@ export function Testimonials() {
                     <span aria-hidden="true" className="grid h-11 w-11 shrink-0 place-items-center rounded-full bg-muted-foreground/70 text-xl text-primary-foreground">{r.name.charAt(0).toUpperCase()}</span>
                     <div className="min-w-0 flex-1">
                       <p className="font-semibold text-foreground">{r.name}</p>
-                      <p className="text-sm text-muted-foreground">Sample review</p>
+                      <p className="text-sm text-muted-foreground">Client review</p>
                     </div>
                     <GoogleMark />
                   </div>
