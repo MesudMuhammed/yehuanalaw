@@ -4,13 +4,12 @@ import { Button } from "@/components/ui/button";
 import { STRENGTHS } from "@/lib/site";
 
 const STRENGTH_ICONS = [Flower2, Clock, Navigation, Globe2];
-// SAMPLE placeholders — replace with real Yehuanna Law Office client reviews before publishing.
+// Real client reviews supplied by Yehuanna Law Office — verified by the firm.
 const REVIEWS: { name: string; text: string }[] = [
-  { name: "Sample Client A", text: "Yehuanna Law Office guided our company through contract negotiations and business registration in Addis Ababa. Every step was explained clearly and handled on time." },
-  { name: "Sample Client B", text: "Their tax advisory team helped us restructure and stay compliant with the Ministry of Revenue. Professional, responsive and very knowledgeable about Ethiopian tax law. We now feel confident about our filings every year." },
-  { name: "Sample Client C", text: "Excellent advice on our employment contracts and HR policies. Practical and easy to work with." },
-  { name: "Sample Client D", text: "They secured our trademark registration quickly and kept us updated throughout the whole process. Highly recommended for protecting your brand." },
-  { name: "Sample Client E", text: "When we faced a commercial dispute, the team acted fast, gave honest guidance and represented us with real skill. The matter was resolved far sooner than we expected, and we never felt left in the dark." },
+  { name: "Eden Deginet", text: "I had an excellent experience with Mr. Yehuanna Law Office when I needed notary services for my immigration documents. He was professional, efficient and charges a fair fee. I highly recommend him to anyone in need of reliable notary services, especially for immigration-related matters." },
+  { name: "Henok Tsega", text: "Through my encounter with this office, I have seen the great talent, dedication and commitment to achieve the needs of the clients and customers. I am really grateful to what you did and keep on doing it." },
+  { name: "Gebregziabher Alemu", text: "A local law firm with a truly global understanding and depth. As a frequent client, their services have always been dynamic, innovative and truly integrated." },
+  { name: "Berhan Gobeze", text: "Sharp, fast, professional. Yehuanna came highly recommended and he met all of our expectations. As diaspora that do not understand labor laws, we had many questions, at times repeatedly. Yehuanna was easy to understand, patient and took time to explain the law using real cases he worked with. Michael gave us advice to protect our company from liability. We will use yehuanna again undoubtedly." },
 ];
 
 export function Pill({ children, dark }: { children: ReactNode; dark?: boolean }) {
@@ -81,7 +80,7 @@ export function Testimonials() {
             <div>
               <p className="text-3xl font-bold uppercase text-foreground">Excellent</p>
               <div aria-label="5 out of 5 stars" className="mt-2 flex justify-center gap-0.5 text-google-yellow">{Array.from({ length: 5 }).map((_, i) => <Star key={i} aria-hidden="true" className="h-9 w-9 fill-current" />)}</div>
-              <p className="mt-2 text-lg text-foreground">Sample reviews shown</p>
+              <p className="mt-2 text-lg text-foreground">Client reviews</p>
               <p aria-label="Google" className="mt-1 text-5xl font-medium tracking-tight">
                 <span className="text-google-blue">G</span><span className="text-google-red">o</span><span className="text-google-yellow">o</span><span className="text-google-blue">g</span><span className="text-google-green">l</span><span className="text-google-red">e</span>
               </p>
@@ -94,7 +93,7 @@ export function Testimonials() {
                     <span aria-hidden="true" className="grid h-11 w-11 shrink-0 place-items-center rounded-full bg-muted-foreground/70 text-xl text-primary-foreground">{r.name.charAt(0).toUpperCase()}</span>
                     <div className="min-w-0 flex-1">
                       <p className="font-semibold text-foreground">{r.name}</p>
-                      <p className="text-sm text-muted-foreground">Sample review</p>
+                      <p className="text-sm text-muted-foreground">Client review</p>
                     </div>
                     <GoogleMark />
                   </div>
