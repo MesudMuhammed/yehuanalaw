@@ -30,10 +30,11 @@ export function HeroSlider() {
           className={`absolute inset-0 -z-10 h-full w-full object-cover transition-[opacity,transform] duration-[1500ms] ${n === i ? "scale-105 opacity-100" : "scale-100 opacity-0"}`}
         />
       ))}
-      <div className="absolute inset-0 -z-10 bg-primary/50" />
-      <div key={i} className="max-w-5xl animate-in fade-in slide-in-from-bottom-4 duration-1000">
-        <h1 className="font-display text-3xl font-bold tracking-wider text-accent sm:text-4xl md:text-6xl">Yehuanna Law Office</h1>
-        <p className="mx-auto mt-5 max-w-4xl text-base leading-relaxed sm:text-xl md:mt-6 md:text-2xl">Full-service law office based in Addis Ababa, Ethiopia, providing comprehensive legal representation, advisory, and consultancy services to individuals, businesses, investors, and organizations.</p>
+      <div className="absolute inset-0 -z-10 bg-[radial-gradient(ellipse_at_center,color-mix(in_oklab,var(--primary)_45%,transparent)_0%,transparent_75%)]" />
+      <div key={i} className="max-w-4xl rounded-2xl border border-accent/40 bg-primary/55 px-6 py-8 shadow-2xl backdrop-blur-[3px] animate-in fade-in slide-in-from-bottom-4 duration-1000 md:px-12 md:py-10">
+        <h1 className="font-display text-3xl font-bold tracking-wider text-accent [text-shadow:0_2px_12px_rgb(0_0_0/0.6)] sm:text-4xl md:text-6xl">Yehuanna Law Office</h1>
+        <div className="mx-auto mt-4 h-0.5 w-20 bg-accent" />
+        <p className="mx-auto mt-5 max-w-3xl text-base font-medium leading-relaxed [text-shadow:0_1px_6px_rgb(0_0_0/0.6)] sm:text-xl md:mt-6 md:text-2xl">Full-service law office based in Addis Ababa, Ethiopia, providing comprehensive legal representation, advisory, and consultancy services to individuals, businesses, investors, and organizations.</p>
         <Link to="/about" className="mt-8 inline-flex items-center gap-2 rounded bg-accent px-7 py-3.5 font-semibold tracking-widest text-accent-foreground shadow-lg transition hover:-translate-y-0.5 hover:opacity-90 md:px-9 md:py-4">
           About Us <ChevronRight className="h-4 w-4" />
         </Link>
