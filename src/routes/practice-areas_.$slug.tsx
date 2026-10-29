@@ -31,7 +31,7 @@ function Area() {
             {d && <p className="mt-5 text-lg opacity-90 md:text-xl">{d.tagline}</p>}
             <Link to="/contact" className="mt-8 inline-flex items-center gap-2 bg-accent px-6 py-3 font-semibold text-accent-foreground">Book a consultation <ArrowRight className="h-4 w-4" /></Link>
           </div>
-          {img && <img src={img} alt={a.title} fetchPriority="high" decoding="async" className="aspect-[3/2] w-full rounded-sm border-4 border-accent/60 object-cover shadow-2xl" />}
+          {img && <img src={img} alt={a.title} fetchPriority="high" decoding="async" className="h-auto w-full rounded-sm border-4 border-accent/60 shadow-2xl" />}
         </div>
       </section>
 
