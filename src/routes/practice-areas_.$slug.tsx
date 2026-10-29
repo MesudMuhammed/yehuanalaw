@@ -23,14 +23,15 @@ function Area() {
   const img = practiceImage(a.slug);
   return (
     <>
-      <section className="relative isolate overflow-hidden bg-primary text-primary-foreground">
-        {img && <img src={img} alt={a.title} width={1536} height={864} className="absolute inset-0 -z-10 h-full w-full object-cover opacity-40" />}
-        <div className="absolute inset-0 -z-10 bg-gradient-to-r from-primary via-primary/85 to-primary/30" />
-        <div className="mx-auto max-w-6xl px-4 py-24 md:py-32">
-          <p className="text-sm font-semibold uppercase tracking-[0.2em] text-accent">Practice area</p>
-          <h1 className="mt-3 max-w-3xl font-display text-4xl font-bold md:text-6xl">{a.title}</h1>
-          {d && <p className="mt-5 max-w-2xl text-lg opacity-90 md:text-xl">{d.tagline}</p>}
-          <Link to="/contact" className="mt-8 inline-flex items-center gap-2 bg-accent px-6 py-3 font-semibold text-accent-foreground">Book a consultation <ArrowRight className="h-4 w-4" /></Link>
+      <section className="bg-primary text-primary-foreground">
+        <div className="mx-auto grid max-w-6xl items-center gap-10 px-4 py-16 md:grid-cols-2 md:py-20">
+          <div>
+            <p className="text-sm font-semibold uppercase tracking-[0.2em] text-accent">Practice area</p>
+            <h1 className="mt-3 font-display text-4xl font-bold md:text-5xl">{a.title}</h1>
+            {d && <p className="mt-5 text-lg opacity-90 md:text-xl">{d.tagline}</p>}
+            <Link to="/contact" className="mt-8 inline-flex items-center gap-2 bg-accent px-6 py-3 font-semibold text-accent-foreground">Book a consultation <ArrowRight className="h-4 w-4" /></Link>
+          </div>
+          {img && <img src={img} alt={a.title} fetchPriority="high" decoding="async" className="aspect-[3/2] w-full rounded-sm border-4 border-accent/60 object-cover shadow-2xl" />}
         </div>
       </section>
 

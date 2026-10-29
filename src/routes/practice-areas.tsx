@@ -28,7 +28,7 @@ function Practice() {
           return (
             <Link key={p.slug} to="/practice-areas/$slug" params={{ slug: p.slug }} className="group flex flex-col overflow-hidden border bg-card transition hover:border-accent hover:shadow-lg">
               <div className="aspect-[16/9] overflow-hidden bg-primary">
-                {img ? <img src={img} alt={p.title} loading="lazy" width={1536} height={864} className="h-full w-full object-cover transition duration-500 group-hover:scale-105" /> : <div className="flex h-full items-center justify-center"><Gavel className="h-10 w-10 text-accent" /></div>}
+                {img ? <img src={img} alt={p.title} loading="lazy" decoding="async" className="h-full w-full object-cover transition duration-500 group-hover:scale-105" /> : <div className="flex h-full items-center justify-center"><Gavel className="h-10 w-10 text-accent" /></div>}
               </div>
               <div className="flex flex-1 flex-col p-6">
                 <h2 className="font-display text-2xl font-bold text-primary">{p.title}</h2>
