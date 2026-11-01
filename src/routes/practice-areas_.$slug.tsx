@@ -24,10 +24,11 @@ function Area() {
   const img = practiceImage(a.slug);
   return (
     <>
-      <section className="relative isolate flex min-h-[420px] items-center overflow-hidden text-primary-foreground md:min-h-[520px]">
-        {img && <img src={img} alt={a.title} fetchPriority="high" decoding="async" className="absolute inset-0 -z-10 h-full w-full object-cover" />}
-        <div className="absolute inset-0 -z-10 bg-primary/45" />
-        <div className="mx-auto w-full max-w-6xl px-4 py-20 text-center">
+      <section className="relative isolate flex h-[460px] items-center justify-center overflow-hidden bg-primary px-4 text-primary-foreground md:h-[560px]">
+        {img && <img src={img} alt="" aria-hidden decoding="async" className="absolute inset-0 -z-20 h-full w-full scale-110 object-cover opacity-60 blur-xl" />}
+        {img && <img src={img} alt={a.title} fetchPriority="high" decoding="async" className="absolute inset-0 -z-10 h-full w-full object-contain" />}
+        <div className="absolute inset-0 -z-10 bg-primary/35" />
+        <div className="mx-auto w-full max-w-5xl text-center">
           <p className="flex flex-wrap items-center justify-center gap-2 text-sm [text-shadow:0_1px_6px_rgb(0_0_0/0.6)]">
             <Link to="/" className="flex items-center gap-1 font-semibold text-accent"><Home className="h-4 w-4" />Home</Link>
             <ChevronRight className="h-4 w-4" />
