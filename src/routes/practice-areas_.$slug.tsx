@@ -112,12 +112,6 @@ function Area() {
             <p className="mt-2 text-sm opacity-90">Speak with our lawyers about your matter.</p>
             <a href={PHONE_HREF} className="mt-5 flex items-center justify-center gap-2 rounded-xl bg-accent px-4 py-3 font-semibold text-accent-foreground"><Phone className="h-4 w-4" />{PHONE}</a>
           </div>
-          <div className="rounded-3xl border bg-card p-6">
-            <p className="mb-3 font-display text-xl font-bold text-primary">All practice areas</p>
-            {PRACTICE_AREAS.map((p) => (
-              <Link key={p.slug} to="/practice-areas/$slug" params={{ slug: p.slug }} className="flex items-center justify-between border-b border-border py-2.5 text-sm text-muted-foreground last:border-0 hover:text-primary" activeProps={{ className: "font-semibold text-primary" }}>{p.title}<ChevronRight className="h-4 w-4 text-accent" /></Link>
-            ))}
-          </div>
         </aside>
       </section>
     </>
