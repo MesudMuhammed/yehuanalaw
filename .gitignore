@@ -30,3 +30,10 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Environment files: .env holds only public (publishable) Supabase values and stays
+# tracked because builds read it. Any other env file may hold private keys.
+.env.*
+!.env.example
+*.pem
+*.key

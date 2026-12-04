@@ -10,3 +10,5 @@
 <!-- LOVABLE:END -->
 
 - Shared testimonials use a native carousel of existing review excerpts; do not imply live Google synchronization or third-party verification without a connected provider.
+
+- Keep `.env` tracked: it holds only publishable Supabase values and builds (Vercel included) read it; all other env files are gitignored and private keys live only in host settings.
